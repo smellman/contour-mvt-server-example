@@ -4,7 +4,10 @@ import {
   Map,
   NavigationControl,
   GeolocateControl,
+  setWorkerUrl,
 } from 'maplibre-gl'
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
+setWorkerUrl(workerUrl)
 
 const styleURL = 'https://tile.openstreetmap.jp/styles/maptiler-basic-ja/style.json'
 const init = async () => {
